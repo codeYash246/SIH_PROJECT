@@ -1,0 +1,181 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated color tokens for agricultural IoT theme */
+  --background: oklch(0.98 0.02 142); /* Light green background */
+  --foreground: oklch(0.25 0 0); /* Dark gray text */
+  --card: oklch(1 0 0); /* White cards */
+  --card-foreground: oklch(0.25 0 0); /* Dark gray card text */
+  --popover: oklch(1 0 0); /* White popovers */
+  --popover-foreground: oklch(0.25 0 0); /* Dark gray popover text */
+  --primary: oklch(0.45 0.15 142); /* Green primary color */
+  --primary-foreground: oklch(1 0 0); /* White text on primary */
+  --secondary: oklch(0.75 0.12 120); /* Light green secondary */
+  --secondary-foreground: oklch(0.25 0 0); /* Dark text on secondary */
+  --muted: oklch(0.96 0.02 142); /* Muted light green */
+  --muted-foreground: oklch(0.45 0 0); /* Muted dark text */
+  --accent: oklch(0.65 0.15 85); /* Amber accent for alerts */
+  --accent-foreground: oklch(1 0 0); /* White text on accent */
+  --destructive: oklch(0.55 0.22 25); /* Red for destructive actions */
+  --destructive-foreground: oklch(1 0 0); /* White text on destructive */
+  --border: oklch(0.9 0.01 142); /* Light green borders */
+  --input: oklch(1 0 0); /* White inputs */
+  --ring: oklch(0.45 0.15 142); /* Green focus rings */
+  --chart-1: oklch(0.7 0.15 142); /* Light green for charts */
+  --chart-2: oklch(0.6 0.18 160); /* Medium green for charts */
+  --chart-3: oklch(0.5 0.2 142); /* Dark green for charts */
+  --chart-4: oklch(0.65 0.15 85); /* Amber for charts */
+  --chart-5: oklch(0.55 0.22 25); /* Red for charts */
+  --radius: 0.5rem;
+  --sidebar: oklch(1 0 0); /* White sidebar */
+  --sidebar-foreground: oklch(0.25 0 0); /* Dark sidebar text */
+  --sidebar-primary: oklch(0.96 0.02 142); /* Light green sidebar primary */
+  --sidebar-primary-foreground: oklch(0.25 0 0); /* Dark text on sidebar primary */
+  --sidebar-accent: oklch(0.75 0.12 120); /* Light green sidebar accent */
+  --sidebar-accent-foreground: oklch(1 0 0); /* White text on sidebar accent */
+  --sidebar-border: oklch(0.9 0.01 142); /* Light green sidebar borders */
+  --sidebar-ring: oklch(0.45 0.15 142); /* Green sidebar focus rings */
+
+  /* Added custom agricultural colors */
+  --success: oklch(0.6 0.18 160); /* Success green */
+  --success-foreground: oklch(1 0 0); /* White text on success */
+  --warning: oklch(0.65 0.15 85); /* Warning amber */
+  --warning-foreground: oklch(0.25 0 0); /* Dark text on warning */
+  --info: oklch(0.6 0.15 220); /* Info blue */
+  --info-foreground: oklch(1 0 0); /* White text on info */
+}
+
+.dark {
+  --background: oklch(0.15 0.02 142); /* Dark green background */
+  --foreground: oklch(0.95 0 0); /* Light text */
+  --card: oklch(0.18 0.02 142); /* Dark green cards */
+  --card-foreground: oklch(0.95 0 0); /* Light card text */
+  --popover: oklch(0.18 0.02 142); /* Dark green popovers */
+  --popover-foreground: oklch(0.95 0 0); /* Light popover text */
+  --primary: oklch(0.6 0.18 142); /* Brighter green primary */
+  --primary-foreground: oklch(0.15 0.02 142); /* Dark text on primary */
+  --secondary: oklch(0.25 0.05 142); /* Dark green secondary */
+  --secondary-foreground: oklch(0.95 0 0); /* Light text on secondary */
+  --muted: oklch(0.22 0.03 142); /* Muted dark green */
+  --muted-foreground: oklch(0.7 0 0); /* Muted light text */
+  --accent: oklch(0.7 0.18 85); /* Brighter amber accent */
+  --accent-foreground: oklch(0.15 0.02 142); /* Dark text on accent */
+  --destructive: oklch(0.6 0.25 25); /* Brighter red */
+  --destructive-foreground: oklch(0.95 0 0); /* Light text on destructive */
+  --border: oklch(0.25 0.05 142); /* Dark green borders */
+  --input: oklch(0.25 0.05 142); /* Dark green inputs */
+  --ring: oklch(0.6 0.18 142); /* Bright green focus rings */
+  --chart-1: oklch(0.7 0.18 142); /* Bright green for charts */
+  --chart-2: oklch(0.65 0.2 160); /* Medium bright green for charts */
+  --chart-3: oklch(0.6 0.22 142); /* Dark bright green for charts */
+  --chart-4: oklch(0.7 0.18 85); /* Bright amber for charts */
+  --chart-5: oklch(0.6 0.25 25); /* Bright red for charts */
+  --sidebar: oklch(0.18 0.02 142); /* Dark green sidebar */
+  --sidebar-foreground: oklch(0.95 0 0); /* Light sidebar text */
+  --sidebar-primary: oklch(0.6 0.18 142); /* Bright green sidebar primary */
+  --sidebar-primary-foreground: oklch(0.15 0.02 142); /* Dark text on sidebar primary */
+  --sidebar-accent: oklch(0.25 0.05 142); /* Dark green sidebar accent */
+  --sidebar-accent-foreground: oklch(0.95 0 0); /* Light text on sidebar accent */
+  --sidebar-border: oklch(0.25 0.05 142); /* Dark green sidebar borders */
+  --sidebar-ring: oklch(0.6 0.18 142); /* Bright green sidebar focus rings */
+
+  /* Dark mode custom agricultural colors */
+  --success: oklch(0.65 0.2 160); /* Brighter success green */
+  --success-foreground: oklch(0.15 0.02 142); /* Dark text on success */
+  --warning: oklch(0.7 0.18 85); /* Brighter warning amber */
+  --warning-foreground: oklch(0.15 0.02 142); /* Dark text on warning */
+  --info: oklch(0.65 0.18 220); /* Brighter info blue */
+  --info-foreground: oklch(0.15 0.02 142); /* Dark text on info */
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Added custom agricultural color tokens */
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Added custom utility classes for agricultural theme */
+@layer utilities {
+  .text-success {
+    color: var(--color-success);
+  }
+  .bg-success {
+    background-color: var(--color-success);
+  }
+  .text-success-foreground {
+    color: var(--color-success-foreground);
+  }
+  .text-warning {
+    color: var(--color-warning);
+  }
+  .bg-warning {
+    background-color: var(--color-warning);
+  }
+  .text-warning-foreground {
+    color: var(--color-warning-foreground);
+  }
+  .text-info {
+    color: var(--color-info);
+  }
+  .bg-info {
+    background-color: var(--color-info);
+  }
+  .text-info-foreground {
+    color: var(--color-info-foreground);
+  }
+}
