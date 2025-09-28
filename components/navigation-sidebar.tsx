@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { Separator } from "@/components/ui/separator"
-import { Home, BarChart3, AlertTriangle, Phone, Info, Gauge, X, Bell } from "lucide-react"
+import { Home, BarChart3, AlertTriangle, Phone, Info, Gauge, X, Bell, Landmark } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 interface NavigationSidebarProps {
@@ -30,6 +30,7 @@ export function NavigationSidebar({
       analytics: "Analytics",
       alerts: "Alerts & Settings",
       notifications: "Notifications",
+      govtScheme: "Government Scheme",
       about: "About",
       contact: "Contact",
       systemStatus: "System Status",
@@ -46,6 +47,7 @@ export function NavigationSidebar({
       analytics: "विश्लेषण",
       alerts: "अलर्ट और सेटिंग्स",
       notifications: "सूचनाएं",
+      govtScheme: "सरकारी योजना",
       about: "के बारे में",
       contact: "संपर्क",
       systemStatus: "सिस्टम स्थिति",
@@ -65,7 +67,8 @@ export function NavigationSidebar({
     { id: "dashboard", label: t.dashboard, icon: Gauge },
     { id: "analytics", label: t.analytics, icon: BarChart3 },
     { id: "alerts", label: t.alerts, icon: AlertTriangle },
-    { id: "notifications", label: t.notifications, icon: Bell }, // Added notifications as separate menu item
+    { id: "notifications", label: t.notifications, icon: Bell },
+    { id: "govt-schemes", label: t.govtScheme, icon: Landmark },
     { id: "about", label: t.about, icon: Info },
     { id: "contact", label: t.contact, icon: Phone },
   ]

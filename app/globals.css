@@ -179,3 +179,19 @@
     color: var(--color-info-foreground);
   }
 }
+
+@keyframes wave {
+  0% {
+    transform: translateX(-50%) scaleX(1);
+  }
+  50% {
+    transform: translateX(0%) scaleX(1.2);
+  }
+  100% {
+    transform: translateX(-50%) scaleX(1);
+  }
+}
+
+.wave-animation {
+  animation: wave 3s infinite linear;
+}

@@ -11,7 +11,7 @@ import { LiveMetrics } from "@/components/live-metrics"
 import { WeatherPanel } from "@/components/weather-panel"
 import { FarmLayout } from "@/components/farm-layout"
 import { ControlPanel } from "@/components/control-panel"
-import { AnalyticsSection } from "@/components/analytics-section"
+import { WaterResourcesSection } from "@/components/water-resources-section"
 import { useIoTData } from "@/hooks/use-iot-data"
 import { useToast } from "@/hooks/use-toast"
 
@@ -330,10 +330,17 @@ export default function AgroSmartDashboard() {
           </div>
         </section>
 
-        {/* Analytics Section */}
-        <section id="analytics" className="py-12 lg:py-16 px-4 lg:px-6">
+        {/* Water Resources Section */}
+        <section id="water-resources" className="py-12 lg:py-16 px-4 lg:px-6">
           <div className="max-w-7xl mx-auto">
-            <AnalyticsSection data={data} language={language} />
+            <WaterResourcesSection />
+          </div>
+        </section>
+
+        {/* Government Schemes Section */}
+        <section id="govt-schemes" className="py-12 lg:py-16 px-4 lg:px-6">
+          <div className="max-w-7xl mx-auto">
+            {/* Content for Government Schemes will go here */}
           </div>
         </section>
 

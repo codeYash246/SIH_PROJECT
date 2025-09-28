@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { Badge } from "@/components/ui/badge"
 import { Separator } from "@/components/ui/separator"
-import { Menu, Home, Gauge, BarChart3, AlertTriangle, Info, Phone, Settings, Bell, User } from "lucide-react"
+import { Menu, Home, Gauge, BarChart3, AlertTriangle, Info, Phone, Settings, Bell, User, Landmark } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 interface MobileNavigationProps {
@@ -21,6 +21,7 @@ export function MobileNavigation({ activeSection, onNavigate }: MobileNavigation
     { id: "dashboard", label: "Live Dashboard", icon: Gauge },
     { id: "analytics", label: "Analytics", icon: BarChart3 },
     { id: "control", label: "Control Panel", icon: Settings },
+    { id: "govt-schemes", label: "Government Scheme", icon: Landmark },
     { id: "about", label: "About", icon: Info },
     { id: "contact", label: "Contact", icon: Phone },
   ]
